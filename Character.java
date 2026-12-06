@@ -45,6 +45,11 @@ public class Character {
         this.level = level;
     }
 
+    // Method to be overridden by subclasses
+    public void performSpecialAbility() {
+        System.out.println(name + " performs a basic action.");
+    }
+
     public void displayInfo() {
         System.out.println("Name: " + name + " | Role: " + role + " | Health: " + health + " | Level: " + level);
     }
